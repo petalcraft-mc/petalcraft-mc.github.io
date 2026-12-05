@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Petalcraft — привилегии и кейсы</title>
+<meta name="description" content="Привилегии и кейсы Minecraft-сервера Petalcraft — сервера, где города строят игроки.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700;900&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=6">
+</head>
+<body>
+
+<header class="nav">
+  <a class="logo" href="#top">petalcraft</a>
+  <nav>
+    <a href="#ranks">Привилегии</a>
+    <a href="#cases">Кейсы</a>
+    <a href="#services">Услуги</a>
+    <a href="#how">Как купить</a>
+  </nav>
+  <a class="btn btn-light" href="https://t.me/petalcraft" target="_blank" rel="noopener">Telegram</a>
+</header>
+
+<section class="hero" id="top">
+  <canvas id="field"></canvas>
+  <div class="hero-text">
+    <h1>PETALCRAFT</h1>
+    <p>Привилегии и кейсы сервера, где города строят игроки.<br>Открытие — 30 декабря.</p>
+    <div class="ip"><button type="button" class="ip-copy" data-ip="dismissed-bamboo.tun.ply.gg" title="Скопировать адрес"><small>Java</small><b>dismissed-bamboo.tun.ply.gg</b><span>копировать</span></button><button type="button" class="ip-copy" data-ip="dismissed-craigslist.tun.ply.gg" title="Скопировать адрес"><small>Bedrock</small><b>dismissed-craigslist.tun.ply.gg</b><span>порт 19132 · копировать</span></button></div>
+    <a class="down" href="#ranks" aria-label="Листать вниз">↓</a>
+  </div>
+</section>
+
+<main>
+  <section class="block" id="ranks">
+    <div class="head">
+      <h2>привилегии</h2>
+      <p>Навсегда, без подписки. Каждая следующая включает всё из предыдущих. Нажми «Подробнее», чтобы увидеть все бонусы, команды и кит.</p>
+    </div>
+    <div class="grid ranks" id="rankGrid"></div>
+  </section>
+
+  <section class="block" id="cases">
+    <div class="head">
+      <h2>кейсы</h2>
+      <p>Открываются на спавне — у сундуков за мостом. Наведи, чтобы заглянуть внутрь.</p>
+    </div>
+    <div class="grid cases" id="caseGrid"></div>
+  </section>
+
+  <section class="block" id="services">
+    <div class="head">
+      <h2>услуги</h2>
+      <p>Размут, разбан, ратуша максимального уровня и игровые монеты. Выдаются автоматически.</p>
+    </div>
+    <div class="grid services" id="serviceGrid"></div>
+  </section>
+
+  <section class="block" id="how">
+    <div class="head"><h2>как купить</h2></div>
+    <div class="steps">
+      <div class="step"><b>01</b><h3>Выбери</h3><p>Привилегию или кейс — нажми «Купить».</p></div>
+      <div class="step"><b>02</b><h3>Укажи ник</h3><p>Ник в Minecraft — точно как в игре.</p></div>
+      <div class="step"><b>03</b><h3>Оплати</h3><p>Картой, СБП или другим способом в окне оплаты.</p></div>
+      <div class="step"><b>04</b><h3>Заходи</h3><p>Покупка придёт автоматически за минуту. Нужно быть онлайн или зайти позже.</p></div>
+    </div>
+    <div class="tags"><span>✦ выдача автоматически</span><span>✦ оплата картой и СБП</span><span>✦ не пришло — тикет в Discord</span></div>
+  </section>
+
+  <section class="block cta">
+    <h2>остались вопросы?</h2>
+    <p>Пиши в поддержку — ответим и поможем.</p>
+    <div class="cta-btns">
+      <a class="btn btn-light" href="https://discord.gg/BBBT9pebv6" target="_blank" rel="noopener">Discord ↗</a>
+      <a class="btn btn-light" href="https://t.me/petalcraft" target="_blank" rel="noopener">Telegram-канал ↗</a>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Подробнее о привилегии">
+  <div class="m-panel"><button class="m-close" type="button" aria-label="Закрыть">✕</button><div class="m-body"></div></div>
+</div>
+
+<footer>petalcraft · не является официальным продуктом Minecraft, не связан с Mojang и Microsoft</footer>
+
+<script type="module" src="app.js?v=7"></script>
+</body>
+</html>
